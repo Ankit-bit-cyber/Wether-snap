@@ -1,0 +1,16 @@
+package com.example.weathersnap.data.remote.dto
+
+import com.google.gson.annotations.SerializedName
+
+data class GeocodingResponseDto(
+    @SerializedName("results") val results: List<CityDto>? = null
+)
+
+data class CityDto(
+    @SerializedName("id") val id: Long,
+    @SerializedName("name") val name: String,
+    @SerializedName("country") val country: String? = null,
+    @SerializedName("latitude") val latitude: Double,
+    @SerializedName("longitude") val longitude: Double,
+    @SerializedName("admin1") val admin1: String? = null
+)
